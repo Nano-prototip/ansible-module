@@ -1,0 +1,10 @@
+- name: Create a test file
+  create_file:
+    path: "{{ create_file_path }}"
+    content: "{{ create_file_content }}"
+  register: create_file_result
+  
+- name: Show file creation result
+  debug:
+    msg: "File created/changes at {{ create_file_path }}"
+  when: create_file_result.changed

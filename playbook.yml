@@ -1,0 +1,9 @@
+- name: Test create_file_role with defaults
+  hosts: localhost
+  connection: local
+  gather_facts: no
+  collections:
+    - szykov.yandex_cloud_elk
+  
+  roles:
+    - role: szykov.yandex_cloud_elk.create_file_role
