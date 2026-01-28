@@ -3,6 +3,7 @@
 Для проверки скрипта использовались файлы:
 
 `./ansible/test_module_vars.json`
+
 `./ansible/create_file.py`
 
 Команда: `python3 create_file.py < ./test_module_vars.json`
